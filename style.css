@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    background-color: #2e2e2e;
+    font-family: "poping", sans-serif;
+    font-weight:bold;
+
+}
+
+.login {
+    border: 2px solid rgba(0, 0, 0);
+    width: 400px;
+    height: 500px;
+    background-color: hsla(0, 0%, 100%, 0.15);
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(0, 0, 0, .5);
+}
+
+a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+a:hover{
+    color: rgb(209, 209, 209);
+    transition: 0.5s;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    padding: 40px;
+    height: 100%;
+    width: 100%;
+    gap: 5px;
+}
+
+h1 {
+    font-weight:bold;
+    font-size: 24px;
+    margin-bottom: 60px;
+}
+
+label {
+    font-size: 20px;
+    letter-spacing: 2px;
+    padding-left: 10px;
+}
+
+input {
+    height: 40px;
+    padding: 0px 20px;
+    background-color: hsla(0, 0%, 49%, 0.582);
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    background: rgb(75, 107, 251);
+    height: 40px;
+    line-height: 40px;
+    border: 1px solid rgba(0, 0, 0);
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    font-weight:bold;
+}
+
+button:hover {
+    background: rgb(66, 94, 220);
+    transition: 0.5s;
+}
